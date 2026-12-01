@@ -87,7 +87,7 @@ var mukesh = new BackendEngineer(experienceYears: 5)
 <div align="center">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://gh-trophy.cdnsoft.net/?username=iSteel27&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies" />
+  <img src="./trophy.svg" alt="GitHub Trophies" />
 </a>
 
 <br /><br />
