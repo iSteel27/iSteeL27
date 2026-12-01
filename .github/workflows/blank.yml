@@ -1,0 +1,35 @@
+name: Update Profile Trophy
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch: # Lets you trigger it manually from the Actions tab
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Trophy SVG
+        uses: ryo-ma/github-profile-trophy@master
+        with:
+          username: iSteel27
+          output_path: ./trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: tokyonight
+          column: 8
+          no_frame: true
+          no_bg: true
+
+      - name: Commit and push trophy.svg
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add trophy.svg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update profile trophy" && git push)
