@@ -87,13 +87,13 @@ var mukesh = new BackendEngineer(experienceYears: 5)
 <div align="center">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=iSteel27&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=iSteel27&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies" />
 </a>
 
 <br /><br />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=iSteel27&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iSteel27&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=iSteel27&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=iSteel27&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br />
 
