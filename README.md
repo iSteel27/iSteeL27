@@ -1,31 +1,47 @@
-# 👋 Hey there, I'm Mukesh!
+# 👋 Yo! I'm Mukesh
 
-> **Backend Engineer · 5 Years of Experience · C# / .NET / Oracle SQL**  
-> *Turning complex business rules into fast APIs, tame Oracle queries, and audit logs that actually make sense.*
+> 🛠️ **Backend Engineer** · ⏳ **5 years in production** · ☕ **Powered by C#, .NET & Oracle SQL**
+>
+> *I write the code that runs at 2 AM, so you don't get paged at 2 AM.*
 
 ```csharp
-var mukesh = new BackendEngineer(experienceYears: 5)
+public class Mukesh : BackendEngineer
 {
-    PrimaryStack = ["C#", ".NET", "LINQ", "Oracle SQL"],
-    Superpower   = "Translating nested LINQ into Oracle SQL without crying",
-    SoftSpot     = "Clean schemas, accessible UIs, and Select2 dropdowns that behave",
-    Motto        = "Make it scalable, keep it compliant, ship it clean."
-};
+    public int    YearsShipping   => 5;               // and counting 🚀
+    public string[] Stack         => ["C#", ".NET", "LINQ", "Oracle SQL"];
+    public string Superpower      => "Turning scary nested LINQ into Oracle SQL that actually runs";
+    public string Kryptonite      => "Select2 dropdowns that won't open the first time";
+    public string Motto           => "Scale it. Log it. Ship it.";
+
+    public bool IsBugSafe(Bug bug) => false; // nothing escapes 🔍
+}
 ```
 
 ---
 
-## ⚡ What 5 Years in the Trenches Looks Like
+## 🧪 5 Years, Compiled
 
-- 🧠 **Backend Architecture (C# & .NET):** I build enterprise backends that don't fall over when real-world edge cases knock on the door.
-- 🐉 **Oracle SQL Whisperer:** From designing normalized schemas to wrestling execution plans, I make heavy queries run lean—especially when bridging **LINQ** and **Oracle**.
-- 🕵️ **Bug Detective & Schema Peacekeeper:** Plugin bindings misbehaving? Models drifting out of sync with database schemas? Consider it traced, fixed, and documented.
-- 📜 **Compliance Without the Chaos:** I treat **audit trails and structured logging** as first-class citizens—because future-you (and the audit team) deserves clarity at 2 AM.
-- 🎨 **Backend–Frontend Harmony:** I care about what happens after the JSON leaves the server—tweaking **CSS**, customizing **Select2**, and keeping interfaces **accessible** and smooth.
+```diff
++ Built enterprise backends that survive real users (the scariest kind of edge case)
++ Rescued Oracle queries from full table scans
++ Got LINQ and Oracle to agree with each other
++ Found plugin binding bugs that hid behind three layers of abstraction
++ Kept models and DB schemas in sync. No drama, no surprises
++ Wrote audit logs auditors actually like reading
+- Bugs left behind: 0 (that I know of 👀)
+```
+
+| 🎮 Class | 🧩 Skill Tree |
+| :--- | :--- |
+| ⚔️ **Backend Warrior** | C#, .NET, LINQ, resilient services, plugin lifecycles |
+| 🐉 **Oracle Tamer** | Schema design, execution plans, query tuning, LINQ → SQL |
+| 🕵️ **Bug Hunter** | Root-cause debugging, schema/model alignment |
+| 📜 **Compliance Paladin** | Audit trails & structured logging that make sense at 2 AM |
+| 🎨 **Frontend Side-Quest** | CSS, Select2 taming, accessibility-first UIs |
 
 ---
 
-## 🧰 The Toolkit
+## 🧰 Loadout
 
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
@@ -36,27 +52,25 @@ var mukesh = new BackendEngineer(experienceYears: 5)
   <img src="https://img.shields.io/badge/Accessibility-005A9C?style=for-the-badge&logo=w3c&logoColor=white" alt="Accessibility" />
 </p>
 
-| Domain | What I Actually Do With It |
-| :--- | :--- |
-| **Core Backend** | C#, .NET, LINQ, resilient service design, plugin lifecycle management |
-| **Data & Databases** | Oracle SQL, schema design, query optimization, LINQ-to-Oracle translation |
-| **UI Integration** | CSS styling, Select2 customization, accessibility-focused frontends |
-| **Craft & Ops** | Audit/compliance logging, schema-model alignment, root-cause debugging |
+---
+
+## 🎯 Current Quests
+
+- [x] Make performance and compliance stop fighting 🏛️
+- [ ] Solve "just one more" competitive programming puzzle 🧩 *(it's never just one)*
+- [ ] Ship open-source dev tools that save other devs time 🌱
+- [ ] Build backends that hold up **and** UIs people actually enjoy 🤝
 
 ---
 
-## 🎯 Side Quests & Current Focus
+## 📡 `ping mukesh`
 
-- 🏛️ **Enterprise Craft:** Designing systems where high performance and strict compliance aren't enemies.
-- 🧩 **Problem Solving:** Sharpening algorithmic thinking through competitive programming puzzles.
-- 🌱 **Open Source:** Contributing to developer-productivity tools and giving back to the ecosystem.
-- 🤝 **Full-Picture Engineering:** Making sure rock-solid backends pair with interfaces humans actually enjoy using.
-
----
-
-## 📡 Ping Me
-
-Let's talk **.NET**, database war stories, or open-source ideas:
+```
+Reply from mukesh: bytes=∞ time=fast TTL=always-online
+Topics accepted: .NET | database war stories | open source | "why is this query slow?"
+```
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mukesh-bhagat-841847171)
 [![Email](https://img.shields.io/badge/muk3sh%40zoho.com-222222?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:muk3sh@zoho.com)
+
+<p align="center"><i>// TODO: add more coffee ☕</i></p>
